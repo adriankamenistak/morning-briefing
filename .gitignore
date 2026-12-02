@@ -1,0 +1,26 @@
+credentials.json
+token.pickle
+__pycache__/
+*.pyc
+.env
+
+# added by Claude: build output, local state, secrets
+node_modules/
+dist/
+.astro/
+.wrangler/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.env
+*.pem
+*.key
+token.pickle
+credentials.json
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+desktop.ini
